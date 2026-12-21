@@ -1,0 +1,33 @@
+{
+ "n": 3564,
+ "name": "Film Photography Practice Coach",
+ "function": "plans a gentle practice routine for film frames: sessions, frames, review time and a 4-week goal",
+ "palette": "#d97706",
+ "layout": "dial",
+ "port": 35640,
+ "defaults": [
+  3.0,
+  30.0,
+  10.0,
+  25.0
+ ],
+ "result": [
+  1.5,
+  30.0,
+  22.5,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Frames per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Frames per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"26\" width=\"92\" height=\"68\" rx=\"6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"8\"/><path d=\"M14 44 H106 M14 76 H106 M34 26 V94 M86 26 V94\" stroke=\"#d97706\" stroke-width=\"5\"/></svg>"
+}
